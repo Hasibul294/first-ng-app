@@ -1,0 +1,9 @@
+<p>Home Page Works!</p>
+<app-greeting [message]="homeMessage()" />
+<input
+  class="input-field"
+  placeholder="Type here something..."
+  type="text"
+  (keyup)="keyUpHandler($event)"
+/>
+<app-counter />

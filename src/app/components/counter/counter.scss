@@ -1,0 +1,56 @@
+.increment {
+  background: linear-gradient(135deg, #2fff86, #00c6ff);
+  padding-inline: 10px;
+  padding-block: 10px;
+  border-width: 0;
+  border-radius: 8px;
+  font-size: medium;
+  margin-right: 10px;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.increment:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 198, 255, 0.4);
+}
+
+.decrement {
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  padding-inline: 10px;
+  padding-block: 10px;
+  border-width: 0;
+  border-radius: 8px;
+  font-size: medium;
+  margin-right: 10px;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.decrement:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(221, 36, 118, 0.4);
+}
+
+.reset {
+  background: linear-gradient(135deg, #757f9a, #d7dde8);
+  padding-inline: 10px;
+  padding-block: 10px;
+  border-width: 0;
+  border-radius: 8px;
+  font-size: medium;
+  margin-right: 10px;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.reset:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(117, 127, 154, 0.4);
+}
