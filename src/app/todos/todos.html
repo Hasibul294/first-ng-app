@@ -1,1 +1,4 @@
-<p>todos works!</p>
+<h3>todos works!</h3>
+@for (item of todoItems(); track item.id) {
+<p>{{ item.title }}</p>
+}
