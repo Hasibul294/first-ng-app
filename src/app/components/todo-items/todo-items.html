@@ -1,0 +1,10 @@
+<li appHighlightCompletedTodo [isCompleted]="item().completed" class="todos__items">
+  <input
+    id="todo-{{ item().id }}"
+    type="checkbox"
+    [checked]="item().completed"
+    [value]="item().completed"
+    (change)="this.todoClicked()"
+  />
+  <label for="todo-{{ item().id }}">{{ item().title | uppercase }}</label>
+</li>
