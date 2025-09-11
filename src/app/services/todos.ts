@@ -7,21 +7,9 @@ import { HttpClient } from '@angular/common/http';
 })
 export class TodosService {
   http = inject(HttpClient)
-  todoItems: Array<TodoItems> = [{
-    title: 'groceries',
-    id: 1001,
-    userId: 1,
-    completed: false
-  },
-  {
-    title: 'car wash',
-    id: 1002,
-    userId: 1,
-    completed: false
-  },]
 
   getTodos() {
     const url = `https://jsonplaceholder.typicode.com/todos`
-    return this.http.get(url);
+    return this.http.get<Array<TodoItems>>(url);
   }
 }

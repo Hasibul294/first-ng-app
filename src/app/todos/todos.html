@@ -1,4 +1,10 @@
-<h3>todos works!</h3>
-@for (item of todoItems(); track item.id) {
-<p>{{ item.title }}</p>
-}
+<h3>Todos List</h3>
+
+<ul>
+  @for (item of todoItems(); track item.id) {
+  <li class="todos__items">
+    <input id="todo-{{ item.id }}" type="checkbox" [value]="item.completed" />
+    <label for="todo-{{ item.id }}">{{ item.title }}</label>
+  </li>
+  }
+</ul>
