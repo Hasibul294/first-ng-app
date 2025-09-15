@@ -7,5 +7,6 @@ import { Component, input } from '@angular/core';
   styleUrl: './greeting.scss'
 })
 export class Greeting {
-  message = input("Hello Hello !")
+  message = input()
+  myMessage = input("This is in component message");
 }
